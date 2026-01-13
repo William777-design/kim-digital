@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kim Digital — Printing • Design • Product</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">
+        <a href="#home" class="logo">Kim Digital</a>
+        <p class="tag">Printing • Design • Product</p>
+      </div>
+      <button class="nav-toggle" aria-controls="nav" aria-expanded="false" id="navToggle" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+      <nav id="nav" class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <h1>Kim Digital</h1>
+        <p class="lead">Quality printing, creative design, and product strategy that elevates your brand.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#contact">Get a Quote</a>
+          <a class="btn btn-ghost" href="tel:+15551234567">Call Us</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="service-grid">
+          <article class="service">
+            <h3>Printing</h3>
+            <p>High-quality offset, digital and large-format printing for any run size.</p>
+            <button class="expander" aria-expanded="false">Details</button>
+            <div class="expander-content">Full-color printing, finishing, packaging, and fast proofs. We partner with eco-friendly suppliers.</div>
+          </article>
+
+          <article class="service">
+            <h3>Design</h3>
+            <p>Branding, packaging, and print-ready layouts from concept to production.</p>
+            <button class="expander" aria-expanded="false">Details</button>
+            <div class="expander-content">Logo systems, brand guidelines, layout, and art direction tailored to your audience.</div>
+          </article>
+
+          <article class="service">
+            <h3>Product</h3>
+            <p>Product strategy, prototyping, and production-ready assets to launch faster.</p>
+            <button class="expander" aria-expanded="false">Details</button>
+            <div class="expander-content">MVP planning, sourcing, dielines, and vendor coordination for smooth delivery.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2>Recent Work</h2>
+        <div class="carousel" id="carousel">
+          <button class="carousel-btn prev" aria-label="Previous">‹</button>
+          <div class="slides" id="slides">
+            <figure class="slide">
+              <img src="https://via.placeholder.com/800x500/800000/fff?text=Project+1" alt="Project 1">
+              <figcaption>Project 1 — Print Campaign</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://via.placeholder.com/800x500/6B0F0F/fff?text=Project+2" alt="Project 2">
+              <figcaption>Project 2 — Branding</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="https://via.placeholder.com/800x500/9B2226/fff?text=Project+3" alt="Project 3">
+              <figcaption>Project 3 — Packaging</figcaption>
+            </figure>
+          </div>
+          <button class="carousel-btn next" aria-label="Next">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">Phone: <a href="tel:+15551234567">+1 (555) 123-4567</a> — Email: <a href="mailto:hello@kim-digital.example">hello@kim-digital.example</a></p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <label><input name="name" placeholder="Your name" required></label>
+          <label><input name="email" type="email" placeholder="Email" required></label>
+          <label><textarea name="message" rows="4" placeholder="How can we help?" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Kim Digital — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile floating CTA -->
+  <a class="fab" href="tel:+15551234567" aria-label="Call us">📞</a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
